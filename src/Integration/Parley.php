@@ -2,7 +2,7 @@
 
 namespace ErnestDefoe\SlowMail\Integration;
 
-use Ernestdefoe\Parley\Relations;
+use ErnestDefoe\Parley\Relations;
 use Flarum\User\User;
 
 /** ernestdefoe/parley: its blocks count both ways, and so does "who can message me" (nobody, or people I follow). */

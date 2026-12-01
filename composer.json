@@ -33,6 +33,9 @@
         "ext-sodium": "*",
         "flarum/core": "^2.0"
     },
+    "conflict": {
+        "ernestdefoe/parley": "<1.11.2"
+    },
     "autoload": {
         "psr-4": {
             "ErnestDefoe\\SlowMail\\": "src/"
