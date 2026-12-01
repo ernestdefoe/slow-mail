@@ -13,7 +13,7 @@ use Psr\Http\Server\RequestHandlerInterface;
 use Tobyz\JsonApiServer\Exception\NotFoundException;
 
 /**
- * POST /api/slow-mail/blocks   { user, blocked: bool }
+ * POST /api/slow-mail/blocks   { user, blocked: bool }.
  *
  * A toggle, so a plain handler: stop (or allow again) letters with someone,
  * both ways. Letters already on their way between you are returned to their

@@ -96,6 +96,7 @@ class Vault
         if (strlen($raw) <= $size) {
             return null;
         }
+
         try {
             $key = $this->key();
         } catch (KeyMissing) {
@@ -172,6 +173,7 @@ class Vault
         if (! $lock->get()) {
             throw new Refused(Refused::SLOW_DOWN);
         }
+
         try {
             if (! $disk->exists(self::KEY_FILE)) {
                 $disk->put(self::KEY_FILE, base64_encode(sodium_crypto_aead_xchacha20poly1305_ietf_keygen()));
