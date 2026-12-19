@@ -68,7 +68,7 @@ html[data-theme^="dark"] {
 
 .SlowMailCorner-postmark {
   position: absolute;
-  right: 26px;
+  inset-inline-end: 26px;
   top: 14px;
   z-index: 1;
   transform: rotate(-11deg);
@@ -140,7 +140,7 @@ html:not(#x-hi) .SlowMailHero-title {
 
   .SlowMailStamp {
     width: 44px;
-    margin-left: -10px;
+    margin-inline-start: -10px;
 
     &:nth-child(1) {
       transform: rotate(-9deg);
@@ -223,7 +223,8 @@ html:not(#x-hi) .SlowMailEnvelope {
   justify-content: space-between;
   min-width: 0;
   min-height: 190px;
-  padding: 16px 16px 18px 20px;
+  padding-block: 16px 18px;
+  padding-inline: 20px 16px;
   background: var(--sm-paper);
   color: var(--sm-ink);
   border-radius: 6px;
@@ -272,7 +273,8 @@ html:not(#x-hi) .SlowMailEnvelope {
   display: flex;
   flex-direction: column;
   min-width: 0;
-  padding: 10px 0 0 18%;
+  padding-block: 10px 0;
+  padding-inline: 18% 0;
 }
 
 .SlowMailEnvelope-label,
@@ -305,7 +307,7 @@ html:not(#x-hi) .SlowMailEnvelope {
 
 .SlowMailEnvelope-new {
   position: absolute;
-  right: 18px;
+  inset-inline-end: 18px;
   bottom: 18px;
   display: grid;
   place-items: center;
@@ -333,7 +335,7 @@ html:not(#x-hi) .SlowMailEnvelope {
 }
 
 .SlowMailEnvelope.is-unread .SlowMailEnvelope-address {
-  padding-right: 54px;
+  padding-inline-end: 54px;
 }
 
 // ---- outbox: journeys ----
@@ -403,7 +405,7 @@ html:not(#x-hi) .SlowMailSent-name {
 
   strong {
     color: var(--text-color);
-    margin-right: 8px;
+    margin-inline-end: 8px;
   }
 }
 
@@ -451,7 +453,8 @@ html:not(#x-hi) .SlowMailSent-name {
   position: absolute;
   width: 10px;
   height: 10px;
-  margin: -5px 0 0 -5px;
+  margin-block: -5px 0;
+  margin-inline: -5px 0;
   border-radius: 50%;
   border: 2px solid var(--primary-color);
   background: var(--body-bg);
@@ -487,8 +490,8 @@ html:not(#x-hi) .SlowMailSent-name {
 
 .SlowMailJourney-ends {
   position: absolute;
-  left: 0;
-  right: 0;
+  inset-inline-start: 0;
+  inset-inline-end: 0;
   bottom: 0;
   display: flex;
   justify-content: space-between;
@@ -504,7 +507,7 @@ html:not(#x-hi) .SlowMailSent-name {
   }
 
   span:last-child {
-    text-align: right;
+    text-align: end;
   }
 }
 
@@ -633,14 +636,15 @@ html:not(#x-hi) .SlowMailSeek-title {
   }
 
   .Button--link {
-    padding-left: 0;
-    margin-right: 14px;
+    padding-inline-start: 0;
+    margin-inline-end: 14px;
   }
 }
 
 .SlowMailChip {
   display: inline-block;
-  margin: 2px 4px 2px 0;
+  margin-block: 2px;
+  margin-inline: 0 4px;
   padding: 2px 9px;
   border-radius: 12px;
   background: var(--control-bg);
@@ -829,15 +833,17 @@ html:not(#x-hi) .SlowMailLetter-name {
 }
 
 .SlowMailLetter-head .SlowMailCorner {
-  margin-left: auto;
+  margin-inline-start: auto;
 }
 
 .SlowMailLetter-paper {
   position: relative;
-  padding: 30px 34px 34px 58px;
+  padding-block: 30px 34px;
+  padding-inline: 58px 34px;
   background-color: var(--sm-paper);
   background-image: linear-gradient(90deg, transparent 40px, rgba(200, 68, 60, 0.35) 40px, rgba(200, 68, 60, 0.35) 41.5px, transparent 41.5px),
     repeating-linear-gradient(transparent 0 31px, var(--sm-line) 31px 32px);
+  :dir(rtl) & { background-image: linear-gradient(270deg, transparent 40px, rgba(200, 68, 60, 0.35) 40px, rgba(200, 68, 60, 0.35) 41.5px, transparent 41.5px), repeating-linear-gradient(transparent 0 31px, var(--sm-line) 31px 32px); }
   background-position: 0 0, 0 22px;
   border-radius: 4px;
   box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1), 0 12px 28px -14px rgba(0, 0, 0, 0.35);
@@ -910,8 +916,8 @@ html:not(#x-hi) .SlowMailLetter-actions .Button--flat {
 
 .SlowMailOpening-sheet {
   position: absolute;
-  left: 8%;
-  right: 8%;
+  inset-inline-start: 8%;
+  inset-inline-end: 8%;
   top: 6%;
   bottom: 6%;
   z-index: 1;
@@ -949,7 +955,7 @@ html:not(#x-hi) .SlowMailLetter-actions .Button--flat {
 
   .SlowMailCorner {
     position: absolute;
-    right: 10px;
+    inset-inline-end: 10px;
     bottom: 10px;
     transform: scale(0.8);
     transform-origin: right bottom;
@@ -958,7 +964,7 @@ html:not(#x-hi) .SlowMailLetter-actions .Button--flat {
 
 .SlowMailOpening-name {
   position: absolute;
-  left: 16px;
+  inset-inline-start: 16px;
   bottom: 14px;
   max-width: 55%;
   overflow: hidden;
@@ -981,11 +987,11 @@ html:not(#x-hi) .SlowMailLetter-actions .Button--flat {
 
 .SlowMailOpening-seal {
   position: absolute;
-  left: 50%;
+  inset-inline-start: 50%;
   bottom: 4%;
   width: 34px;
   height: 34px;
-  margin-left: -17px;
+  margin-inline-start: -17px;
   border-radius: 50%;
   background: radial-gradient(circle at 35% 30%, #e36a5f, #a8322b 70%);
   transition: opacity 0.3s;
@@ -1049,7 +1055,7 @@ html:not(#x-hi) .SlowMailLetter-actions .Button--flat {
   background: none;
   color: var(--control-color);
   font: inherit;
-  text-align: left;
+  text-align: start;
   cursor: pointer;
 
   .Avatar {
@@ -1119,7 +1125,7 @@ textarea.FormControl.SlowMailWrite-paper {
 }
 
 .SlowMailWrite-count {
-  text-align: right;
+  text-align: end;
 }
 
 .SlowMailWrite-journey {
@@ -1168,11 +1174,11 @@ textarea.FormControl.SlowMailWrite-paper {
 
 .SlowMailWrite-foldSheet {
   position: absolute;
-  left: 50%;
+  inset-inline-start: 50%;
   top: 6px;
   width: 90px;
   height: 110px;
-  margin-left: -45px;
+  margin-inline-start: -45px;
   background: var(--sm-paper);
   background-image: repeating-linear-gradient(transparent 0 13px, var(--sm-line) 13px 14px);
   border-radius: 3px;
@@ -1183,11 +1189,11 @@ textarea.FormControl.SlowMailWrite-paper {
 .SlowMailWrite-foldEnvelope {
   .airmail-edge();
   position: absolute;
-  left: 50%;
+  inset-inline-start: 50%;
   top: 40px;
   width: 140px;
   height: 86px;
-  margin-left: -70px;
+  margin-inline-start: -70px;
   display: flex;
   justify-content: flex-end;
   padding: 4px;
@@ -1262,7 +1268,7 @@ textarea.FormControl.SlowMailWrite-paper {
 
   .SlowMailHero-stamps {
     position: absolute;
-    right: 14px;
+    inset-inline-end: 14px;
     top: -10px;
 
     .SlowMailStamp {
@@ -1271,7 +1277,7 @@ textarea.FormControl.SlowMailWrite-paper {
   }
 
   .SlowMailHero-text {
-    padding-right: 60px;
+    padding-inline-end: 60px;
   }
 
   .SlowMailHero-write {
@@ -1279,9 +1285,11 @@ textarea.FormControl.SlowMailWrite-paper {
   }
 
   .SlowMailLetter-paper {
-    padding: 22px 16px 24px 34px;
+    padding-block: 22px 24px;
+    padding-inline: 34px 16px;
     background-image: linear-gradient(90deg, transparent 22px, rgba(200, 68, 60, 0.35) 22px, rgba(200, 68, 60, 0.35) 23.5px, transparent 23.5px),
       repeating-linear-gradient(transparent 0 31px, var(--sm-line) 31px 32px);
+    :dir(rtl) & { background-image: linear-gradient(270deg, transparent 22px, rgba(200, 68, 60, 0.35) 22px, rgba(200, 68, 60, 0.35) 23.5px, transparent 23.5px), repeating-linear-gradient(transparent 0 31px, var(--sm-line) 31px 32px); }
   }
 
   .SlowMailLetter-body {
@@ -1302,7 +1310,7 @@ textarea.FormControl.SlowMailWrite-paper {
   }
 
   .SlowMailEnvelope-address {
-    padding-left: 4px;
+    padding-inline-start: 4px;
   }
 }
 
